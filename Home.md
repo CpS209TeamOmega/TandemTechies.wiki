@@ -13,7 +13,7 @@ Welcome to the TandemTechies wiki!
 
 ***
 
-## Lore:
+# Lore:
 
 In the ancient land of Quadrania, a story waits to unfold. Control your destiny! Solve the riddle of the blocks alone or with a friend, and purge the land from the ancient curse that threatens to destroy it!
 
