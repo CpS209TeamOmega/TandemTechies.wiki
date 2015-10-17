@@ -37,12 +37,6 @@ In the ancient land of Quadrania, a story waits to unfold. Control your destiny!
 
    Implement a single-player version of the game.  It will cover the basic purpose of the game for one person.  There will be gems other items to collect for points.  The game will present puzzles to the player that he will have to solve using blocks.  He also will be able to play different levels of difficulty from Easy to Normal to Hard and Cheat mode.
 
-Easy mode: 
-*  Small number of enemies
-*  Slow enemies
-*  15 lives
-*  Unlimited block inventory 
-
 Normal mode: 
 *  Moderate number of enemies
 *  Slow enemies
@@ -55,7 +49,7 @@ Hard mode:
 *  7 lives
 *  Very limited block inventory
 
-Cheat mode:
+Easy/Cheat mode:
 *  Unlimited lives
 *  Enemies cannot hurt the player
 *  The player can fly through the world
