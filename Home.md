@@ -42,17 +42,20 @@ Normal mode:
 *  Slow enemies
 *  10 lives 
 *  Limited block inventory
+*  Normal scores
 
 Hard mode: 
 *  Moderate number of enemies on each level
 *  Fast moving enemies
 *  7 lives
 *  Very limited block inventory
+*  Score x 3
 
 Easy/Cheat mode:
 *  Unlimited lives
 *  Enemies cannot hurt the player
 *  The player can fly through the world
+*  No scores
 
 ## B-level:
 
