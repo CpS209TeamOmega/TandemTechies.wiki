@@ -9,7 +9,7 @@ Welcome to the TandemTechies wiki!
 *  Difficulty levels
 *  Single player and multiplayer
 
-   This game will be a two-dimensional interface with a character that will be controlled by the player, and a world through which the player will travel.  At the opening screen, the player will select a difficulty level which will impact how skillful he will have to be in order accomplish the goals of the game.  The player also can choose a single player or multiplayer version which will affect the game-play throughout. The goals will be achieved through solving different puzzles and collecting items that will result in the increase of the player’s score.  As the player travels and solves puzzles, he will continue to higher levels of the game. 
+   This game will be a two-dimensional interface with a character that will be controlled by the player, and a world through which the player will travel.  At the opening screen, the player will select a difficulty level which will impact how skillful he will have to be in order accomplish the goals of the game. The player also can choose a single player or multiplayer version which will affect the game-play throughout. The goals will be achieved through solving different puzzles and collecting items that will result in the increase of the player’s score.  As the player travels and solves puzzles, he will continue to higher levels of the game.
 
 ***
 
@@ -62,7 +62,7 @@ Cheat mode:
 
 ## B-level:
 
-   Implement a save/load function that will save the progress of the player to the exact position and score where he saved it.  He will be able to load back and start exactly where he left off.  
+   Implement a save/load function that will save the progress of the player to the exact position and score where he saved it.  He will be able to load back and start exactly where he left off.    
 
 Implement sound when certain things happen:
 *  Collecting an item
@@ -74,7 +74,7 @@ Implement sound when certain things happen:
 
 ## A-level:
 
-   Implement a multiplayer function that allows for multiple characters and multiple people to play.  One character type will be a the advancer.  He will collect items and lay blocks.  The other character type will be the defender.  He is invulnerable to enemies and will defend the advancers from the enemies by getting in the enemies’ ways.  The advancer will have the same abilities as the single player character.  The defender will have slower movement and decreased jumping ability, but he cannot be attacked by monsters.  Difficulty level specifications will remain the same.
+   Implement a multiplayer function that allows for multiple characters and multiple people to play.  One character type will be a the Debugger.  He will collect items and lay blocks.  The other character type will be the Encrypter.  He is invulnerable to enemies and will defend the Debuggers from the enemies by getting in the enemies’ ways.The advancer will have the same abilities as the single player character.  The Encrypter will have slower movement and decreased jumping ability, but he cannot be attacked by monsters.  Difficulty level specifications will remain the same.
 
 ## Bonus:
 
