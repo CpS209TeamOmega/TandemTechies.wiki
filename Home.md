@@ -73,6 +73,4 @@ Implement sound when certain things happen:
 
    Allow the game to be played on multiple platforms.
 
-We'll see how this all works out. 8)
-
 
