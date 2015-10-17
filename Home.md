@@ -47,7 +47,7 @@ Normal mode:
 Hard mode: 
 *  Moderate number of enemies on each level
 *  Fast moving enemies
-*  7 lives
+*  1 life
 *  Very limited block inventory
 *  Score x 3
 
