@@ -1,1 +1,1 @@
-Tandem Techies
+Every update sends a packet of the other player's location to the other player.
