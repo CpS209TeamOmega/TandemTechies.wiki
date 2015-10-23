@@ -1,8 +1,15 @@
-MileStone::Alpha
-    Due 11/02
-    Please refer to the main page for the work will be done.
+# MileStone::Alpha
+     Due 11/02
+* level loading: JBob
+* placeable blocks: JBob
+* collectables: Isaak
+* score tracking: Isaak
+* framework: Sam, Will
 
-
-MileStone::Beta
+# MileStone::Beta
     Due 11/09
-    Please refer to the main page for the work will be done.
+* networking: Sam, Will
+* resources(sounds, images): Isaak
+* state save functionality: JBob
+* AI: Sam
+* Difficulty scaling: JBob
