@@ -1,0 +1,1 @@
+The client might send a json file contains the player's current position to the server and the server will return a json file contains the other player's position as well.
