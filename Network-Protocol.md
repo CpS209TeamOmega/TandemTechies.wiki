@@ -1,1 +1,2 @@
-Every update sends a packet of the other player's location to the other player.
+# Networking
+When the player chooses to play multiplayer, a server on his computer is created, and he is connected to this server. For another player to connect, he must enter the IP address of the server, which will connect him. Once players are connected, the position info of each player will be sent to the server every time the update() function is called.
