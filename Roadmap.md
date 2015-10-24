@@ -4,14 +4,14 @@
      Due 11/02
 * level loading: JBob
 * placeable blocks: JBob
-* collectables: Isaak
-* score tracking: Isaak
+* collectibles: Izaac
+* score tracking: Izaac
 * framework: Sam, Will
 
 # MileStone::Beta
     Due 11/09
 * networking: Sam, Will
-* resources(sounds, images): Isaak
+* resources(sounds, images): Izaac
 * state save functionality: JBob
 * AI: Sam
 * Difficulty scaling: JBob
