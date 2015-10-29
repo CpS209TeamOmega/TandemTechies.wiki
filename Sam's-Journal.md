@@ -1,0 +1,7 @@
+* **Thursday October 15** Finished project proposal, _2 hours_
+* **Thursday October 22** Finished project design, _3.5 hours_
+* **Monday October 26** Worked on the framework, _1.5 hours_
+* **Monday October 26** Finished very basic graphics, _.5 hours_
+* **Tuesday October 27** Got the graphics working with side scrolling, _2 hours_
+* **Tuesday October 27** Finished a fair bit of collision detection and added lots of comments, _3 hours_
+* **Wednesday October 28** Finished the collision detection and player movement, added unit tests, and cleaned up code, _3 hours_
