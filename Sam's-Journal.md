@@ -5,5 +5,6 @@
 * **Tuesday October 27** Got the graphics working with side scrolling, _2 hours_
 * **Tuesday October 27** Finished a fair bit of collision detection and added lots of comments, _3 hours_
 * **Wednesday October 28** Finished the collision detection and player movement, added unit tests, and cleaned up code, _3 hours_
-* **Friday October 30** Worked on making the game menu work better and started on the score system with Izaac, _5 hours_
+* **Friday October 30** Worked on making the game menu work better and started on the score system with Izaac, _4 hours_
 * **Saturday October 31** Got the block placing and taking to work and made the GUI in general a lot better. Lots of bug fixes, and also a level reset system. _8 hours_
+* **Monday November 2** Did a lot of bug fixing for the alpha version, then turned in the alpha version. _2 hours_
