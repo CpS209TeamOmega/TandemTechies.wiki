@@ -1,8 +1,26 @@
 # Networking
-Each player has an id number, which is used to track which player is which when sending and receiving packets.
 
-When the player chooses to play multiplayer, a server on his computer is created, and he is connected to this server. For another player to connect, he must enter the IP address of the server, which will connect him. Once players are connected, the position info of each player will be sent to the server every time the update() function is called.
+A server exists somewhere for players to connect to. The limit of players per server is two, since this game is a two-player networked game. When the player chooses to play multiplayer, the player connects to the IP address that the player specifies. The server will then send a "Connect" message to any other clients.
 
-If you wanted to send a packet, it would look like this: [id] [x] [y]. Here is an example of what the packets would look like if the player's id was 2 and the position was (20, 30):
+There is actually a separate timer running on the client to send data to the server. Here are a list of "commands" that it sends:
 
-- 2 20 30
+Level [x]
+* Tells the client which level the player(s) already connected are on.
+
+Collect [x][y]
+* Tells the client that another player has collected a collectible at the position (x, y).
+
+Finished
+* Tells the client that another player has finished the level.
+
+Reset
+* Tells the client that another player has reset the level, whether by pressing "r" or by dying.
+
+Remove [x][y]
+* Tells the client that the block at the position (x, y) has been removed.
+
+Block[x][y]
+* Tells the client that a block has been placed at the position (x, y)
+
+[x][y][d]
+* Gives the client the updated x position, y position, and direction the other player is facing.
