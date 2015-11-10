@@ -9,5 +9,8 @@
 * **Saturday October 31** Got the block placing and taking to work and made the GUI in general a lot better. Lots of bug fixes, and also a level reset system. _8 hours_
 * **Monday November 2** Did a lot of bug fixing for the alpha version, then turned in the alpha version. _2 hours_
 * **Tuesday November 3** Added enemies and fixed a weird GUI glitch. _2 hours_
+* **Friday November 6** Bug fixes and minor code fixes. _1 hour_
+* **Saturday November 7** Added Sounds, Finished most of the networking. _8 hours_
+* **Monday November 9** Finished level loading and saving, finished beta version. _3 hours_
 
-# Total: 31 Hours
+# Total: 43 Hours
