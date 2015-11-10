@@ -1,4 +1,4 @@
-*Thursday October 15* Finished project proposal, 2 hours&nbsp
+*Thursday October 15* Finished project proposal, 2 hours \n
 *Thursday October 22* Finished project design, 3 hours
 *Monday October 26* Worked on the framework and the menu and the user input, 3 hours
 *Tuesday October 27* the menu and the user input, added comments, 1.5 hours
