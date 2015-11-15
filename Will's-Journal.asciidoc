@@ -7,3 +7,5 @@
 1. *Friday November 06* Implemented server with Sam 4 hours or so
 1. *Sunday November 08* Implemented cheat mode, server testing 3 hours
 1. *Monday November 09* Bug fixed Tried on UDP server, Changed the keyboard settings, fixed cheat mode 4 hours
+1. *Tuesday November 10* Added Effects on Game 3 hours
+1. *Saturday November 14* Added flying enemy, Bullets and effects 7 hours
