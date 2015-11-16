@@ -17,3 +17,14 @@
 **Cheat Mode**: If you feel like giving up and cannot finish a level, just hit the c key  This key toggles cheat mode. Cheat mode give you an infinite jump height and greatly increases the speed of the player. Also, the bullets from the gun will not stop when they hit an enemy - they will keep going until they hit a block.
 
 **High Scores**: When you lose all of your lives, you can input your name into the high score list. Also, if you finish the game, your name can also go into the list. In order to see high scores, just press 'Esc' and then press the High Scores button, and you can see all of the high scores.
+
+## All Key Commands:
+* **W/Up**: Make the player jump
+* **A/Left**: Move the player left
+* **D/Right**: Move the player right
+* **Z**: Place a block in front of the player
+* **X**: Remove the block in front of the player
+* **R**: Restart the current level
+* **C**: Toggle Cheat Mode
+* **Space**: Shoot a bullet
+* **ESC**: Open the game menu
