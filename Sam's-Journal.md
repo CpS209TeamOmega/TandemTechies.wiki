@@ -12,5 +12,7 @@
 * **Friday November 6** Bug fixes and minor code fixes. _1 hour_
 * **Saturday November 7** Added Sounds, Finished most of the networking. _8 hours_
 * **Monday November 9** Finished level loading and saving, finished beta version. _3 hours_
+* **Thursday November 12** Cleaned up some code, touched up the server. _2 hours_
+* **Sunday November 15** Fixed up the server except for one bug, and everything else is pretty much working how it is supposed to. Just a few bugs here and there. _6 hours_
 
-# Total: 43 Hours
+# Total: 51 Hours
