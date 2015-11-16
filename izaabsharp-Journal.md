@@ -9,4 +9,4 @@
 * **Sunday, 8 Nov 2015:** Set up ui for score display and worked on sound. _(3 hours)_
 * **Monday, 9 Nov 2015:** Worked more on score display, but could not get it to work. Helped with the final push for beta version. _(3 hours)_
 * **Saturday, 14 Nov 2015:** Got the file format for score display to work. _(2 hours)_
-* **Sunday, 15 Nov 2015:** Finished score display. Got paperwork final paperwork done. _(5 hours)_
+* **Sunday, 15 Nov 2015:** Finished score display. Got paperwork final paperwork done. _(6 hours)_
