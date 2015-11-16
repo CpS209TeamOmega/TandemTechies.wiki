@@ -7,3 +7,5 @@ Design session. Finished lab 6 for everyone and designed essential methods and c
 **10/27**
 PoC final work with team. (3 hrs)
 
+**11/6**
+Met with Will to go over load/save functionality (1 hr)
