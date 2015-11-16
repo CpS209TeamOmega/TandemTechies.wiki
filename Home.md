@@ -1,3 +1,5 @@
+![Cover Image](https://github.com/Samhenry97/TandemImages/blob/master/Cover.png)
+
 Welcome to the TandemTechies wiki!
 
 # Overview:
