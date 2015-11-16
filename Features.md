@@ -1,17 +1,18 @@
 # Features
 
-# MileStone::Alpha
+# Mile Stone::Alpha
      Due 11/02
-* level loading: **Done**
-* placeable blocks: **Done**
-* collectibles: **Done**
-* score tracking: **Done**
-* framework: **Done**
+* Level design: **Done** (JimBob and Sam)
+* Level loading: **Done** (Sam and Will)
+* Blocks: **Done** (Sam and Will)
+* Collectibles: **Done** (Izaac and Sam)
+* Score: **Done** (Izaac and Sam)
+* Framework: **Done** (Sam and Will)
 
-# MileStone::Beta
+# Mile Stone::Beta
     Due 11/09
-* networking: **Done**
-* resources(sounds, images): **Done**
-* state save functionality: **Done**
-* AI: **Done**
-* Difficulty scaling: **Done**
+* Networking: **Done** (Sam and Will)
+* Resources(sounds, images): **Done** (Izaac, Sam and Will)
+* State save functionality: **Done** (Sam)
+* AI: **Done** (Sam and Will)
+* Difficulty scaling: **Done** (Sam and Will)
