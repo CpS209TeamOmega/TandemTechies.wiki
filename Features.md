@@ -6,36 +6,36 @@
 
 Normal mode: 
 *  Limited jump _-Complete-_
-*  Limited speed
-*  Normal gun
-*  8 lives 
-*  Enemies kill you
+*  Limited speed _-Complete-_
+*  Normal gun _-Complete-_
+*  8 lives _-Complete-_
+*  Enemies kill you _-Complete-_
 
 Easy/Cheat mode:
-*  Player invincible
-*  Extended jump
-*  Upgraded gun
+*  Player invincible _-Complete-_
+*  Extended jump _-Complete-_
+*  Upgraded gun _-Complete-_
 
 ## B-level:
 
-   Implement a save/load function that will save the progress of the player to the exact position and score where he saved it.  He will be able to load back and start exactly where he left off.    
+   Implement a save/load function that will save the progress of the player to the exact position and score where he saved it.  He will be able to load back and start exactly where he left off. _-Complete-_
 
 Implement sound when certain things happen:
-*  Collecting a coin
-*  Losing a life
-*  Jumping
-*  Smashing an enemy
-*  Shooting the gun
-*  Bullet hits the wall
-*  Laying / picking up a block
-*  Advancing a level
-*  Cheat mode activation / deactivation
-*  Game start
-*  Background music
+*  Collecting a coin _-Complete-_
+*  Losing a life _-Complete-_
+*  Jumping _-Complete-_
+*  Smashing an enemy _-Complete-_
+*  Shooting the gun _-Complete-_
+*  Bullet hits the wall _-Complete-_
+*  Laying / picking up a block _-Complete-_
+*  Advancing a level _-Complete-_
+*  Cheat mode activation / deactivation _-Complete-_
+*  Game start _-Complete-_
+*  Background music _-Complete-_
 
 ## A-level:
 
-   Implement a multiplayer function that allows for multiple characters and multiple people to play. Two players cooperate to win the game.
+   Implement a multiplayer function that allows for multiple characters and multiple people to play. Two players cooperate to win the game. _-Complete-_
 
 ## Bonus:
 
